@@ -1,0 +1,6 @@
+{
+  "name": "Build with M.A.N",
+  "description": "Build with M.A.N is M.A.N's futuristic 3D web developer portfolio featuring interactive Three.js visuals, responsive websites, software projects, and a live Supabase message centre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
