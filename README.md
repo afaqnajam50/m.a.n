@@ -28,3 +28,11 @@ npm run build
 1. Upload all files from this repository to your GitHub repository (for example, `Build-with-M.A.N`).
 2. In your GitHub repository settings, go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 3. Push to the `main` branch. The included `.github/workflows/deploy.yml` workflow will build `dist/` and publish it automatically to GitHub Pages.
+
+## Redesign notes
+
+- Hero follows the "Creative Director" reference: large title left, portrait centre, serif tagline right, numbered services row. The portrait is `public/assets/aistudio/portrait-hero.jpg`; a profile photo uploaded in the Admin Panel replaces it automatically.
+- Five background videos live in `public/assets/videos/` (hero, about + skills, projects, downloads + gallery, contact + admin). Only the video in view plays.
+- Gallery fallbacks still look for `assets/profile-full.jpg` and `assets/workspace.jpg`; put your own files in `public/assets/` (or upload gallery photos from the Admin Panel).
+- Supabase URL and publishable key are unchanged (override with `VITE_SUPABASE_URL` / `VITE_SUPABASE_PUBLISHABLE_KEY` if needed).
+- `.npmrc` sets `legacy-peer-deps=true` so plain `npm install` works; `bun install` also works.
