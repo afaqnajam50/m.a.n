@@ -1,0 +1,7 @@
+GITHUB PAR UPLOAD KARNE KE STEPS
+1. ZIP extract karo. Folder "build-with-man" ke ANDAR ki files repo ke root mein upload karo
+   (package.json, index.html, src, public, .github ... sab root mein hon).
+2. Hidden folder ".github" zaroor upload ho (is mein deploy.yml hai). Agar drag-drop se na jaye to
+   Add file > Create new file > ".github/workflows/deploy.yml" bana kar uska code paste karo.
+3. Settings > Pages > Source = "GitHub Actions".
+4. Actions tab mein green run ka intezar karo, phir site par Ctrl+Shift+R karo.
